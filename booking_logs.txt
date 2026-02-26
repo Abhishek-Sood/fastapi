@@ -1,0 +1,9 @@
+User bohemia@example.com created booking 1
+User bohemia@example.com created booking 2
+User adminuser created booking 3
+User adminuser created booking 4
+User adminuser created booking 5
+User adminuser created booking 6
+User adminuser created booking 7
+User adminuser created booking 8
+User adminuser created booking 9
